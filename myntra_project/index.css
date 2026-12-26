@@ -97,24 +97,28 @@ width: 100%;
     max-height: 5em;
     font-weight: 700;
 }
-.category_items{
+.category_items {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-evenly;
+    justify-content: center;
 }
-.sale_items{
+
+.sale_items {
     width: 250px;
 }
 
-.footer_container{
-    padding: 30px 0px 40px 0px;
+.footer_container {
+    padding: 30px 0 40px;
     background: #fafbfc;
     display: flex;
     justify-content: space-evenly;
+    max-width: 1080px;
+    margin: auto;
 }
-.footer_column{
+.footer_column {
     display: flex;
     flex-direction: column;
+    min-width: 180px;
 }
 .footer_column a{
     color: #696b79;
@@ -131,4 +135,19 @@ width: 100%;
     color: #94969f;
     text-align: end;
     padding: 15px;
+}
+.social_icons {
+    display: flex;
+    gap: 15px;
+    font-size: 22px;
+}
+
+.app_download {
+    width: 140px;
+    height: auto;
+}
+.app_download1{
+    width: 20%;
+    height: auto;
+    margin-bottom: 10px;
 }
